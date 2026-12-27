@@ -6,6 +6,9 @@ Chaque fiche suit le même plan : objectif, ce que j'ai fait, commandes, ce que 
 
 ## Sommaire
 
+### Expérience terrain
+- [Stage chez PC Halle : 140 interventions](stage/experience-terrain.md)
+
 ### Réseau (Cisco Packet Tracer, pfSense)
 - [Projet LAN/WAN et sécurité](reseau/projet-lan-wan.md)
 - [ACL](reseau/acl.md)
